@@ -1,0 +1,10 @@
+.caixa {
+    display: flex;
+    background-color: blueviolet;
+}
+
+.caixa div {
+    background-color: maroon;
+    margin: 10px;
+    padding: 10px;
+}
